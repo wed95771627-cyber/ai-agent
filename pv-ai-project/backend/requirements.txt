@@ -1,0 +1,14 @@
+langchain
+langchain-community
+chromadb
+pypdf
+python-docx
+pandas
+openpyxl
+python-dotenv
+llama-cpp-python
+sentence-transformers
+fastapi
+uvicorn
+python-multipart
+cors
